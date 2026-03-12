@@ -1,0 +1,26 @@
+Enter full name:       Nate
+You must enter your full name.
+Enter full name:       Nate Golden
+
+Enter password:        No
+Password must be 8 characters or more 
+with at least one digit and one uppercase letter.
+Enter password:        Insecure123  
+
+Enter email address:   idonwanna
+Please enter a valid email address.
+Enter email address:   idonwanna@.com
+Please enter a valid email address.
+Enter email address:   nategolden@email.com
+
+Enter phone number:    123456789
+Please enter a valid phone number (10 digits, with optional +1 country code).
+Enter phone number:    1(425) 123-6789
+
+Enter zipcode:         980       
+Please enter a valid US ZIP code (5 digits, 9 digits, or ZIP+4).
+Enter zipcode:         98007-6404
+
+Hi Nate, thanks for creating an account.
+We'll text your confirmation code to this number: (425) 123-6789
+ZIP code on file: 980076404
